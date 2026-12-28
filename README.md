@@ -7,4 +7,4 @@ href="https://zyo.lol/keodollie">zyo</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a 
 href="https://kuro.rip/sweetesly">kuro</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-<img src="https://i.postimg.cc/7h7FwthZ/Khong-Co-Tieu-De1212-20261221233954.png" width="750">
+<img src="https://i.postimg.cc/CxbG5LJ1/Khong-Co-Tieu-De4-20261228195719.png" width="750">
